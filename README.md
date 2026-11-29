@@ -3,6 +3,8 @@
 
 <p align="center">A tiny, frameless Windows remote for Spotify — no login, no API key, no dependencies.</p>
 
+<p align="center"><img src="screenshot.png" alt="Spotify Controller window" width="200"></p>
+
 <a id="table-of-contents"></a>
 <h2 align="center">📋 Table of Contents</h2>
 
@@ -48,6 +50,7 @@ python spotify_control.py --check
 | --- | --- |
 | `spotify_control.py` | The whole app: media keys, volume COM bridge, cover lookup, and Tkinter UI. |
 | `Run Spotify Controller.bat` | Double-click launcher that starts the app with `pythonw` (no console window). |
+| `screenshot.png` | Preview image of the controller window, shown above. |
 
 <a id="roadmap"></a>
 <h2 align="center">🗺️ Roadmap</h2>
